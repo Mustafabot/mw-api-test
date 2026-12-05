@@ -1,0 +1,10 @@
+{
+  "name": "mw-api-test",
+  "version": "1.0.0",
+  "description": "MediaWiki API test tool — send requests and inspect JSON responses",
+  "type": "module",
+  "dependencies": {
+    "wiki-saikou": "^7.6.0",
+    "dotenv": "^16.6.1"
+  }
+}

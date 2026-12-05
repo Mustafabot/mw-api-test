@@ -1,0 +1,7 @@
+{
+  "defaultWiki": "zh",
+  "wikis": {
+    "zh": { "apiUrl": "https://mzh.moegirl.org.cn/api.php" },
+    "cm": { "apiUrl": "https://commons.moegirl.org.cn/api.php" }
+  }
+}
